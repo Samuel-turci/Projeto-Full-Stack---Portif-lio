@@ -1,0 +1,29 @@
+.intro{
+    box-sizing: border-box;
+    width: 100%;
+    height: 750px;
+    background-image: url(/assets/bg/Background_Intro.png);
+    background-position: center;
+    background-size: cover;
+    
+    
+
+}
+#tag{
+    display: flex;
+    gap: 16px;
+    margin-block: 80px 94px;
+    margin-inline: auto;
+
+    width: 754px;
+    height: 40px;
+}
+
+#seta{
+    width: 32px;
+    margin: auto;
+    &:img{
+        width: 32px;
+        height: 32px;
+    }
+}

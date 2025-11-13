@@ -1,0 +1,53 @@
+header{
+    width: 1040px;
+    height: 447px;
+    padding-top: 120px;
+
+
+    margin: auto;
+    justify-items: center;
+}
+
+#photo{
+    width: 112px;
+    height: 112px;
+    
+}
+
+#photo img{
+    width: 112px;
+    height: 112px;
+    
+}
+
+#text-area{
+    width: 680px;
+    height: 159px;
+    text-align: center;
+}
+
+h1{
+    font-family: var(--font-inconsolata);
+    font: var(--text-subtitle-inconsolata);
+    margin-top: 56px;
+    margin-bottom: 8px;
+
+    color: var(--base-color-gray200);
+
+}
+h1 span{
+    color: var(--red-color);
+}
+
+strong{
+    font: var(--text-title-lg);
+    color: var(--base-color-gray100);
+}
+
+h2{
+    font-family: var(--font-maven);
+    font: var(--text-sm-maven);
+    color: var(--base-color-gray300);
+
+    margin-top: 20px;
+}
