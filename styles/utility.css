@@ -1,0 +1,12 @@
+.subtitle{
+    font-family: var(--font-inconsolata);
+    font: var(--text-subtitle-inconsolata);
+    color: var(--red-color);
+}
+
+.title-md{
+    font-family: var(--font-asap);
+    font: var(--text-title-md);
+    color: var(--base-color-gray100);
+    margin-top: 8px;
+}
