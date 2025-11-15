@@ -33,6 +33,9 @@ h2{
     }
 
 }
+.card:hover{
+    border: 0.5px solid var(--base-color-gray300);
+}
 
 h3{
     font-family: var(--font-asap);
@@ -63,4 +66,27 @@ p{
 }
 .project{
     height: 100%;
+}
+
+.area-services{
+    width: 100%;
+    height: 480px;
+
+    background-color: var(--base-color-gray600);
+
+}
+
+.services-cards{
+    display: flex;
+    gap: 24px;
+    width: 888px;
+    height: 155px;
+
+    margin: auto;
+    margin-top: 120px;
+    
+    img{
+        width: 280px;
+        height: 155px;
+    }
 }

@@ -10,3 +10,44 @@
     color: var(--base-color-gray100);
     margin-top: 8px;
 }
+
+#button{
+    display: flex;
+    width: 400px;
+    height: 68px;
+    align-items: center;
+
+    padding: 24px;
+
+    background-color: var(--base-color-gray400);
+    border-radius: 8px;
+
+    font-family: var(--font-maven);
+    font: var(--text-md-maven);
+    color: var(--base-color-gray200);
+
+
+    #logo{
+        width: 28px;
+        height: 28px;
+        margin-right: 12px;
+    }
+
+    a{
+        width: 300px;
+        font-family: var(--text-md-maven);
+        color: var(--base-color-gray200);
+        text-decoration: none;
+    }
+
+    img{
+        width: 20px;
+        height: 20px;
+
+    }
+
+}
+
+#button:hover{
+    border: 1px solid var(--blue-color);
+}
